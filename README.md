@@ -97,21 +97,7 @@ The pins are on the 60-pin connector on the left side of the PC-1500(A); see the
 [connector drawing](https://github.com/Ante1000/Sharp_PC-1500_Software_UART/blob/main/img/pc1500_60pin_connector.png)
 in the Software UART repository.
 
-```
-PC-1500 (60-pin)                                  I2C device / module
-            Schottky diode or 1N4149
-PC7  pin 10  ────────|<|──────────┬───────────────  SCL
-            (cathode/stripe       |
-             toward PC7)         4.7k (optional)
-                                  |
-                                 VCC
-PB2  pin 27  ─────────[ 470 ohm]──┬───────────────  SDA
-                                  |
-                                 4.7k (optional)
-                                  |
-                                 VCC
-GND  pin 55  ─────────────────────────────────────  GND
-```
+![Connection of an I2C device to the 60-pin connector of the PC-1500: pin 10 (PC7, SCL) through a diode, pin 27 (PB2, SDA) through 470 ohm and GND pins 52-55](img/pc1500_i2c_connection.png)
 
 - **VCC** is the supply of the I2C device, 3.3 V or 5 V. The device has its own supply.
 - **The diode on SCL** (BAT43, BAT85, 1N5817 or any other Schottky diode, 1N4148 also works) is
